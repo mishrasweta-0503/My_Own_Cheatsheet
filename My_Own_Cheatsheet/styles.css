@@ -1,0 +1,46 @@
+html {
+    font-size: 18px;
+  }
+  
+  @media only screen and (max-width: 1000px) {
+    html {
+      font-size: 16px;
+    }
+  }
+  
+  @media only screen and (max-width: 680px) {
+    html {
+      font-size: 14px;
+    }
+  }
+
+h1{
+    text-align: center;
+}
+
+h2{
+    text-align: center;
+    color: purple;
+}
+
+#table1{
+    text-align: left;
+}
+
+#tableattributes{
+    text-align: left;
+}
+
+#table2{
+    text-align: left;
+}
+
+table, th, td{
+    margin-left: auto;
+    margin-right: auto;
+    border: 1px solid black;
+}
+
+body{
+    background-color: lightgray;
+}
